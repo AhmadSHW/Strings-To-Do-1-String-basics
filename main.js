@@ -12,7 +12,7 @@ console.log(removeBlanks(" Pl ayTha tF u nkyM usi c ")); // "PlayThatFunkyMusic"
 function getDigits(str) {
 	var newStr = "";
 	for (var i = 0; i < str.length; i++) {
-		if (str[i] >= '0' && str[i] <= '9'); {
+		if (str[i] >= '0' && str[i] <= '9') {
 			newStr += str[i];
 		}
 	}
